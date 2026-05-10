@@ -1,0 +1,71 @@
+# ========== Python ==========
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# ========== Java ==========
+*.class
+target/
+*.jar
+*.war
+*.ear
+.settings/
+.project
+.classpath
+*.iml
+.idea/
+
+# ========== Node.js ==========
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# ========== 前端构建产物 ==========
+dist/
+build/
+
+# ========== 系统文件 ==========
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ========== 编辑器/IDE ==========
+.vscode/
+*.swp
+*.swo
+*~
+
+# ========== 日志 ==========
+*.log
+logs/
+
+# ========== 临时文件 ==========
+*.tmp
+*.bak
+*.cache
+
+# ========== 环境配置（含敏感信息） ==========
+.env.local
+.env.*.local
+
+# ========== 上传文件缓存 ==========
+.uploads/
+
+# ========== 模型文件（太大，不纳入版本控制） ==========
+*.pt
+*.onnx
+*.pth
+
+# ========== 打包文件 ==========
+*.zip
+*.tar.gz
+*.rar
